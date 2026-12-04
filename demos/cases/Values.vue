@@ -41,7 +41,7 @@ const handler2 = ev => {
 		/>
 		<span class="demo-code">{{ JSON.stringify(values1) }}</span>
 		<br />
-		<Button text="Reset x1" :onclick="() => { values1.x1 = 1 }" />
+		<Button text="Reset x1" :onclick="() => { values1.x1 = 1 }" />{{ " " }}
 		<Button text="Reset x2" :onclick="() => { values1.x2 = 1 }" />
 	</div>
 

@@ -1,3 +1,9 @@
+## 2.6.3
+
+### Fixes
+
+- Line breaks in item tooltips are not applied
+
 ## 2.6.2
 
 ### Fixes

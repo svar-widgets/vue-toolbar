@@ -1,6 +1,6 @@
 {
   "name": "@svar-ui/vue-toolbar",
-  "version": "2.6.2",
+  "version": "2.6.3",
   "description": "SVAR Vue Toolbar library - create button and icon panels with configurable, responsive layouts",
   "productTag": "toolbar",
   "type": "module",
@@ -13,7 +13,10 @@
     "lint": "eslint . --report-unused-disable-directives",
     "preview": "vite preview",
     "prepare": "husky",
-    "prettier": "prettier --write ./src/ ./demos/"
+    "prettier": "prettier --write ./src/ ./demos/ ./tests/",
+    "test": "tests/run.sh",
+    "test:refs": "TARGET=svelte tests/run.sh",
+    "test:start": "vite --config tests/vite.config.js --open"
   },
   "exports": {
     ".": {
@@ -36,8 +39,8 @@
   ],
   "dependencies": {
     "@svar-ui/lib-dom": "0.14.2",
-    "@svar-ui/lib-vue": "1.1.0",
-    "@svar-ui/vue-core": "2.6.2"
+    "@svar-ui/lib-vue": "1.1.1",
+    "@svar-ui/vue-core": "2.6.3"
   },
   "peerDependencies": {
     "vue": "^3.0.0"
